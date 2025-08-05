@@ -117,7 +117,7 @@ def gen_textured_window(l,m):
     ### assign texture randomly for an lxl window using a number of quaternions
     ### equal to m
     A = np.ones((l,l,4))
-    qs = rng.random(size=(m,4))
+    qs = rng.normal(size = 4)
     for i in range(m):
         qs[i] = qs[i] / np.linalg.norm(qs[i]) 
         
